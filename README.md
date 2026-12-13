@@ -2,6 +2,10 @@
 
 This repository is a copy of **AdminLTE 3**, a responsive administration template built on Bootstrap and JavaScript. The original project is by [ColorlibHQ / AdminLTE.io](https://github.com/ColorlibHQ/AdminLTE); the [MIT license](LICENSE) credits ColorlibHQ. This repository is a reference copy of that upstream source, not a new dashboard product or a claim of original authorship.
 
+![AdminLTE 3 upstream dashboard demo rendered from the checked-in index.html](docs/adminlte-upstream-demo.png)
+
+*Upstream demo captured locally from this repository's static `index.html`. Its cards and charts contain template sample data.*
+
 ## What the code contains
 
 AdminLTE supplies a reusable page shell, components, sample screens, JavaScript behaviors, styles, and a large set of front-end plugins. The checked-in package is version `3.1.0-pre` according to `package.json`. It includes both editable source and prebuilt assets:
