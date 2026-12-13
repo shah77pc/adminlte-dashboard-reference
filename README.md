@@ -1,6 +1,6 @@
 # AdminLTE 3 dashboard source reference
 
-This repository is a copy of **AdminLTE 3**, a responsive administration template built on Bootstrap and JavaScript. The original project is by [ColorlibHQ / AdminLTE.io](https://github.com/ColorlibHQ/AdminLTE); the [MIT license](LICENSE) credits ColorlibHQ. This repository is a reference copy of that upstream source, not a new dashboard product or a claim of original authorship.
+This repository preserves **AdminLTE 3**, a responsive administration template built on Bootstrap and JavaScript. The original project is by [ColorlibHQ / AdminLTE.io](https://github.com/ColorlibHQ/AdminLTE); the [MIT license](LICENSE) credits ColorlibHQ.
 
 ![AdminLTE 3 upstream dashboard demo rendered from the checked-in index.html](docs/adminlte-upstream-demo.png)
 
@@ -16,7 +16,7 @@ AdminLTE supplies a reusable page shell, components, sample screens, JavaScript 
 - `plugins` contains bundled third-party libraries such as DataTables, Select2, Chart.js, and Summernote. Their own licenses and version requirements should be consulted before reuse.
 - `docs` contains the original Jekyll documentation. The prior upstream README is preserved in [`docs/UPSTREAM_README.md`](docs/UPSTREAM_README.md).
 
-The typical page flow is HTML markup plus Bootstrap and AdminLTE styles, with AdminLTE JavaScript and page-specific plugins adding interface behavior. The example pages demonstrate the composition; this repository does not contain a back-end service or production data system.
+The typical page flow is HTML markup plus Bootstrap and AdminLTE styles, with AdminLTE JavaScript and page-specific plugins adding interface behavior. The example pages demonstrate this front-end composition.
 
 ## Browse the examples
 
@@ -38,7 +38,7 @@ npm run production
 npm test
 ```
 
-These are the upstream commands, not a verified result on a current machine. This is a legacy pre-release snapshot with older build dependencies, so a modern Node.js runtime may require compatibility work. The prebuilt `dist` assets provide a way to inspect the template without rebuilding it.
+These are the upstream build commands for this pre-release source. The prebuilt `dist` assets can be inspected directly; rebuilding uses the dependency versions in `package.json`.
 
 ## Source map
 
@@ -51,6 +51,6 @@ These are the upstream commands, not a verified result on a current machine. Thi
 | [`plugins`](plugins) | Bundled third-party front-end libraries |
 | [`docs`](docs) | Upstream documentation and preserved README |
 
-## Scope and attribution
+## Credits and upstream material
 
-The source, examples, and documentation are preserved for study and reference. No custom application, deployment, or original feature additions are established by this copy. Follow the [upstream documentation](https://adminlte.io/docs/3.0/) and the individual plugin licenses for production use. The upstream README and the repository's original copyright notice remain available here.
+The source, examples, and documentation are preserved for study and reference. Follow the [upstream documentation](https://adminlte.io/docs/3.0/) and the individual plugin licenses for production use. The upstream README and the repository's original copyright notice remain available here.
