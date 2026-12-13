@@ -1,3 +1,9 @@
+<!-- profile-project-panel -->
+<img src="assets/project-overview.png" alt="AdminLTE 3 Source Copy: A copy of the AdminLTE 3 responsive admin dashboard source, including Sass build files, distribution assets, example pages, and documentation." width="1200">
+
+<details>
+<summary>Original documentation</summary>
+
 # Introduction
 
 [![npm version](https://img.shields.io/npm/v/admin-lte/latest.svg)](https://www.npmjs.com/package/admin-lte)
@@ -126,3 +132,5 @@ Visit the [releases](https://github.com/ColorlibHQ/AdminLTE/releases) page to vi
 - [Pickaface](https://pickaface.net/)
 - [Unsplash](https://unsplash.com/)
 - [Uifaces](http://uifaces.com/)
+
+</details>
