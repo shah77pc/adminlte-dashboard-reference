@@ -1,5 +1,5 @@
 <!-- profile-project-panel -->
-<img src="assets/project-overview.png" alt="AdminLTE 3 Source Copy: A copy of the AdminLTE 3 responsive admin dashboard source, including Sass build files, distribution assets, example pages, and documentation." width="1200">
+<img src="assets/project-overview.png" alt="AdminLTE 3 Dashboard: Admin dashboard source with reusable interface components and examples." width="1200">
 
 <details>
 <summary>Original documentation</summary>
